@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Appointment App</string>
+    <string name="schedule_appointment_n_with_ease">Schedule Appointment\n with Ease</string>
+    <string name="how_are_you_today">How Are You Today?</string>
+    <string name="hi_jon">Hi Jon</string>
+    <string name="title_activity_detail">DetailActivity</string>
+</resources>

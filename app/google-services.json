@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "333562277413",
+    "project_id": "appointment-app-1-a6ba4",
+    "storage_bucket": "appointment-app-1-a6ba4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333562277413:android:5ef55d20ea13b5f48919cc",
+        "android_client_info": {
+          "package_name": "com.nentor2.appointmentapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB43BEVBGM5L0pxU0y4dkL2rMgp3n2AY3Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
